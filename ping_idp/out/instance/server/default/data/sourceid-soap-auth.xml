@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SoapAuth xmlns="http://www.sourceid.org/2004/04/soapauth">
+    <Incoming/>
+    <Outgoing>
+        <Basic providerID="(SP) ::: http://localhost:8001/saml2_auth/acs/" ssl="false" disableCertChainValidation="true" password="eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiQU5SUGRkaWo1NSIsInZlcnNpb24iOiI5LjIuMS4xIn0..Guk6EDzYLe8pcs2kROrAlA.96hO4RCuj2SRkY6WDfQnGA.dP3Dzd_-LLRce2q4CfJI3Q" username="lucid"/>
+    </Outgoing>
+</SoapAuth>

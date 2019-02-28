@@ -1,0 +1,6 @@
+2019-02-25 12:44:09,900 | Administrator | UserAdmin,Admin,CryptoAdmin | 127.0.0.1 | USER | LOGIN_ATTEMPT |  | Login was successful
+2019-02-25 12:44:09,940 | Administrator | UserAdmin,Admin,CryptoAdmin | 127.0.0.1 | USER | ACTIVATE |  | Administrator
+2019-02-25 12:55:44,509 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | USER | LOGIN_ATTEMPT |  | Login was successful
+2019-02-25 13:06:46,902 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | PCV | CREATE |  | pingdir
+2019-02-25 13:06:46,922 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | PCV | CREATE |  | sample
+2019-02-25 13:09:27,264 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | IDP_ADAPTER | CREATE |  | sample

@@ -1,0 +1,25 @@
+2019-02-25 12:39:37,254 pf.operational.mode: STANDALONE
+2019-02-25 12:39:37,256 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-25 12:39:37,256 Creating temp directory: /opt/out/instance/server/default/tmp
+2019-02-25 12:54:09,177 pf.operational.mode: STANDALONE
+2019-02-25 12:54:09,178 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-25 12:54:54,385 pf.operational.mode: STANDALONE
+2019-02-25 12:54:54,386 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-26 02:39:54,545 pf.operational.mode: STANDALONE
+2019-02-26 02:39:54,565 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-26 05:23:52,721 pf.operational.mode: STANDALONE
+2019-02-26 05:23:52,723 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-26 05:25:30,600 pf.operational.mode: STANDALONE
+2019-02-26 05:25:30,601 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-27 06:45:45,833 pf.operational.mode: STANDALONE
+2019-02-27 06:45:45,853 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-28 03:53:10,446 pf.operational.mode: STANDALONE
+2019-02-28 03:53:10,448 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-28 04:09:18,215 pf.operational.mode: STANDALONE
+2019-02-28 04:09:18,216 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-28 04:57:22,747 pf.operational.mode: STANDALONE
+2019-02-28 04:57:22,748 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-28 05:07:12,408 pf.operational.mode: STANDALONE
+2019-02-28 05:07:12,410 Set 46 system properties from /opt/out/instance/bin/run.properties
+2019-02-28 05:29:02,081 pf.operational.mode: STANDALONE
+2019-02-28 05:29:02,083 Set 46 system properties from /opt/out/instance/bin/run.properties

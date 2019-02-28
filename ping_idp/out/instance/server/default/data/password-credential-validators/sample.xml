@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urn:PluginConfiguration isInheritExtendedContractAttributes="false" name="sample" xmlns:urn="urn:sourceid.org:saml2:adapter:conf">
+    <urn:Fields/>
+    <urn:AdvancedFields/>
+    <urn:Tables>
+        <urn:Table name="Users">
+            <urn:Row>
+                <urn:Field name="Username">lucid</urn:Field>
+                <urn:Field name="Password">WofcR-LTtjvQhZV31sI1hrDiHKeJIsKESrSGngcTYUQ.a1vEPEMF.2</urn:Field>
+                <urn:Field name="Confirm Password">p-fYgsvn9WqoCUnL5Oi1GcGl2dyYdsNa6pNComwWEB0.gdDmN7EE.2</urn:Field>
+            </urn:Row>
+        </urn:Table>
+    </urn:Tables>
+</urn:PluginConfiguration>

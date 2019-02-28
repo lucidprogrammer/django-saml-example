@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<md:EntityDescriptor xmlns:md="urn:oasis:names:tc:SAML:2.0:metadata" xmlns:ds="http://www.w3.org/2000/09/xmldsig#" entityID="http://localhost:9777/saml/saml2/idp/metadata.php">
+  <md:IDPSSODescriptor protocolSupportEnumeration="urn:oasis:names:tc:SAML:2.0:protocol">
+    <md:KeyDescriptor use="signing">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>MIID/zCCAuegAwIBAgIJAPh1FIg+vGM/MA0GCSqGSIb3DQEBBQUAMIGVMQswCQYDVQQGEwJVSzEOMAwGA1UECAwFSEVSVFMxEjAQBgNVBAcMCVNURVZFTkFHRTEOMAwGA1UECgwFTFVDSUQxDjAMBgNVBAsMBVNBTEVTMRYwFAYDVQQDDA1lc3Byb3NpZHAuY29tMSowKAYJKoZIhvcNAQkBFhtsdWNpZHByb2dyYW1tZXJAaG90bWFpbC5jb20wHhcNMTUwNTIyMDY0MzQ4WhcNMjUwNTIxMDY0MzQ4WjCBlTELMAkGA1UEBhMCVUsxDjAMBgNVBAgMBUhFUlRTMRIwEAYDVQQHDAlTVEVWRU5BR0UxDjAMBgNVBAoMBUxVQ0lEMQ4wDAYDVQQLDAVTQUxFUzEWMBQGA1UEAwwNZXNwcm9zaWRwLmNvbTEqMCgGCSqGSIb3DQEJARYbbHVjaWRwcm9ncmFtbWVyQGhvdG1haWwuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0djSRTwZzn18XhaYebIh3UWi4OJ7e+1H06tWT1mOoNjrp1K7lWxzpmqgp58n0JnJejRkQhwLSGKW+DMo2kRKt/eik2JLOMTNAP2LNqAf+Q2XX9uM2X8Po4ETnUhRL0kFmLd9BKSWmTeoQVX/X3/5lNIJz58vuLzrRF0NwUiY0QS35wE+DtqGnxXkLZK0sXZMb9AsiQHYa6P5C1Wc2N6dqV963KTZtOark3dU0N3BWAK9UoHBhCKlssmyJRcEmc6YvICmqiKouP0056rRcF9DXnfg3rofjn2XdHladlPiv3LnJzm6vcZTVWe69psckoO7hgxrgWM91vNzkBhbLvr2bQIDAQABo1AwTjAdBgNVHQ4EFgQU0rdp0ZIAMR+r4UFd/2x7pwYPxjkwHwYDVR0jBBgwFoAU0rdp0ZIAMR+r4UFd/2x7pwYPxjkwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOCAQEAnf70uANXbx+dOx/CZY7A1Mp6xc+sfqCA5tgNxb65kkmzAG8joux9vYlK3R3G3QI/OLdLON3GTUsEvOQBErU1oQaGRudnmYtLhuXTwnUXFMbxpxAC1q4DZWUO4OrPz4bkO9DGKGZlVJ3anokoMRZWE2bjpt0pZg4TjzzBAIe7L2vQWUjmHK8AHgp8wTxCtCfflQKOWj1D0O+wweqSpVCH1S3dZADKwzjRN+AeVC+SlyXrcGnpzB1GohXfC/e6ctSn+uVsf0bctB93UVT3dPxsDY5P0KFmDWnWdd5DgqH7nrKI+hvuooMMTMWNr87UjVfg6vld8PhHRPGNv4oijY6qWw==</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:KeyDescriptor use="encryption">
+      <ds:KeyInfo xmlns:ds="http://www.w3.org/2000/09/xmldsig#">
+        <ds:X509Data>
+          <ds:X509Certificate>MIID/zCCAuegAwIBAgIJAPh1FIg+vGM/MA0GCSqGSIb3DQEBBQUAMIGVMQswCQYDVQQGEwJVSzEOMAwGA1UECAwFSEVSVFMxEjAQBgNVBAcMCVNURVZFTkFHRTEOMAwGA1UECgwFTFVDSUQxDjAMBgNVBAsMBVNBTEVTMRYwFAYDVQQDDA1lc3Byb3NpZHAuY29tMSowKAYJKoZIhvcNAQkBFhtsdWNpZHByb2dyYW1tZXJAaG90bWFpbC5jb20wHhcNMTUwNTIyMDY0MzQ4WhcNMjUwNTIxMDY0MzQ4WjCBlTELMAkGA1UEBhMCVUsxDjAMBgNVBAgMBUhFUlRTMRIwEAYDVQQHDAlTVEVWRU5BR0UxDjAMBgNVBAoMBUxVQ0lEMQ4wDAYDVQQLDAVTQUxFUzEWMBQGA1UEAwwNZXNwcm9zaWRwLmNvbTEqMCgGCSqGSIb3DQEJARYbbHVjaWRwcm9ncmFtbWVyQGhvdG1haWwuY29tMIIBIjANBgkqhkiG9w0BAQEFAAOCAQ8AMIIBCgKCAQEA0djSRTwZzn18XhaYebIh3UWi4OJ7e+1H06tWT1mOoNjrp1K7lWxzpmqgp58n0JnJejRkQhwLSGKW+DMo2kRKt/eik2JLOMTNAP2LNqAf+Q2XX9uM2X8Po4ETnUhRL0kFmLd9BKSWmTeoQVX/X3/5lNIJz58vuLzrRF0NwUiY0QS35wE+DtqGnxXkLZK0sXZMb9AsiQHYa6P5C1Wc2N6dqV963KTZtOark3dU0N3BWAK9UoHBhCKlssmyJRcEmc6YvICmqiKouP0056rRcF9DXnfg3rofjn2XdHladlPiv3LnJzm6vcZTVWe69psckoO7hgxrgWM91vNzkBhbLvr2bQIDAQABo1AwTjAdBgNVHQ4EFgQU0rdp0ZIAMR+r4UFd/2x7pwYPxjkwHwYDVR0jBBgwFoAU0rdp0ZIAMR+r4UFd/2x7pwYPxjkwDAYDVR0TBAUwAwEB/zANBgkqhkiG9w0BAQUFAAOCAQEAnf70uANXbx+dOx/CZY7A1Mp6xc+sfqCA5tgNxb65kkmzAG8joux9vYlK3R3G3QI/OLdLON3GTUsEvOQBErU1oQaGRudnmYtLhuXTwnUXFMbxpxAC1q4DZWUO4OrPz4bkO9DGKGZlVJ3anokoMRZWE2bjpt0pZg4TjzzBAIe7L2vQWUjmHK8AHgp8wTxCtCfflQKOWj1D0O+wweqSpVCH1S3dZADKwzjRN+AeVC+SlyXrcGnpzB1GohXfC/e6ctSn+uVsf0bctB93UVT3dPxsDY5P0KFmDWnWdd5DgqH7nrKI+hvuooMMTMWNr87UjVfg6vld8PhHRPGNv4oijY6qWw==</ds:X509Certificate>
+        </ds:X509Data>
+      </ds:KeyInfo>
+    </md:KeyDescriptor>
+    <md:SingleLogoutService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="http://localhost:9777/saml/saml2/idp/SingleLogoutService.php"/>
+    <md:NameIDFormat>urn:oasis:names:tc:SAML:2.0:nameid-format:transient</md:NameIDFormat>
+    <md:SingleSignOnService Binding="urn:oasis:names:tc:SAML:2.0:bindings:HTTP-Redirect" Location="http://localhost:9777/saml/saml2/idp/SSOService.php"/>
+  </md:IDPSSODescriptor>
+  <md:ContactPerson contactType="technical">
+    <md:GivenName>Lucid</md:GivenName>
+    <md:SurName>Programmer</md:SurName>
+    <md:EmailAddress>lucidprogrammer@hotmail.com</md:EmailAddress>
+  </md:ContactPerson>
+</md:EntityDescriptor>

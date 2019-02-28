@@ -1,0 +1,288 @@
+2019-02-25 06:07:03,220  INFO  [com.pingidentity.crypto.JCEManagerBase] Using cipher suites defined in com.pingidentity.crypto.SunJCEManager.xml
+2019-02-25 06:07:03,330  INFO  [com.pingidentity.crypto.CertificateServiceImpl] RSA key size 1024 is supported
+2019-02-25 06:07:03,330  INFO  [com.pingidentity.crypto.CertificateServiceImpl] RSA key size 2048 is supported
+2019-02-25 06:07:03,330  INFO  [com.pingidentity.crypto.CertificateServiceImpl] RSA key size 4096 is supported
+2019-02-25 06:07:03,332  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA256withRSA is supported
+2019-02-25 06:07:03,332  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA384withRSA is supported
+2019-02-25 06:07:03,332  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA512withRSA is supported
+2019-02-25 06:07:03,332  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Selected 2048 as default key size for RSA
+2019-02-25 06:07:03,332  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Selected SHA256withRSA as default signature algorithm for RSA
+2019-02-25 06:07:03,350  INFO  [com.pingidentity.crypto.CertificateServiceImpl] EC key size 256 is supported
+2019-02-25 06:07:03,350  INFO  [com.pingidentity.crypto.CertificateServiceImpl] EC key size 384 is supported
+2019-02-25 06:07:03,350  INFO  [com.pingidentity.crypto.CertificateServiceImpl] EC key size 521 is supported
+2019-02-25 06:07:03,351  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA256withECDSA is supported
+2019-02-25 06:07:03,352  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA384withECDSA is supported
+2019-02-25 06:07:03,352  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Signature algorithm SHA512withECDSA is supported
+2019-02-25 06:07:03,352  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Selected 256 as default key size for EC
+2019-02-25 06:07:03,352  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Selected SHA256withECDSA as default signature algorithm for EC
+2019-02-25 06:07:03,545  INFO  [com.pingidentity.crypto.jwk.MasterKeySet] created key with id: l6h8ICarmQ
+2019-02-25 06:07:03,805  INFO  [com.pingidentity.crypto.CertificateServiceImpl] Loaded 149 trust anchors from /etc/ssl/certs/java/cacerts
+2019-02-25 06:07:04,698  INFO  [org.sourceid.saml20.domain.mgmt.impl.MediatorImpl] Server is standalone.
+2019-02-25 06:07:05,058  INFO  [org.sourceid.saml20.domain.mgmt.impl.DataSourceManagerImpl] Initializing JNDI lookup
+2019-02-25 06:07:05,091  INFO  [org.eclipse.jetty.util.log] Logging initialized @4237ms to org.eclipse.jetty.util.log.Slf4jLog
+2019-02-25 06:07:05,137  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] ConnectionTimeOut 60000
+2019-02-25 06:07:05,137  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] RequestTimeOut 120000
+2019-02-25 06:07:05,137  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] VerifyHostname true
+2019-02-25 06:07:05,140  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] Shutting down the SoapHttpConnectionPoolingManager
+2019-02-25 06:07:05,141  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] SoapHttpConnectionPoolingManager shut down
+2019-02-25 06:07:05,147  INFO  [org.sourceid.saml20.metadata.partner.impl.MetadataDirectoryHybridDbImpl] Migrating connections to new storage format ...
+2019-02-25 06:07:05,149  INFO  [org.sourceid.saml20.metadata.partner.impl.MetadataDirectoryHybridDbImpl] Finished migrating, total conns migrated = 0
+2019-02-25 06:07:05,570  INFO  [org.sourceid.saml20.domain.mgmt.impl.PartnerCertMigrator] Migrating partner certificates.
+2019-02-25 06:07:05,573  INFO  [org.sourceid.saml20.domain.mgmt.impl.PartnerCertMigrator] Finished migrating partner certificates.
+2019-02-25 06:07:05,573  INFO  [org.sourceid.saml20.domain.mgmt.impl.PartnerCertMigrator] Cleaning up partner certificates for 0 connections.
+2019-02-25 06:07:05,588  INFO  [org.sourceid.saml20.domain.mgmt.impl.PartnerCertMigrator] Persisting cleanup to disk. This may take a while.
+2019-02-25 06:07:05,589  INFO  [org.sourceid.saml20.domain.mgmt.impl.PartnerCertMigrator] Finished cleaning up partner certificates.
+2019-02-25 06:07:05,591  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] Shutting down the SoapHttpConnectionPoolingManager
+2019-02-25 06:07:05,591  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] SoapHttpConnectionPoolingManager shut down
+2019-02-25 06:07:05,642  INFO  [org.sourceid.oauth20.domain.ClientManagerXmlFileImpl] Migrating clients to new storage format ...
+2019-02-25 06:07:05,645  INFO  [org.sourceid.oauth20.domain.ClientManagerXmlFileImpl] Finished migrating, total clients migrated = 0
+2019-02-25 06:07:06,100  WARN  [org.eclipse.jetty.server.AbstractConnector] Ignoring deprecated socket close linger time
+2019-02-25 06:07:06,106  WARN  [org.eclipse.jetty.server.AbstractConnector] Ignoring deprecated socket close linger time
+2019-02-25 06:07:06,110  WARN  [org.eclipse.jetty.server.AbstractConnector] Ignoring deprecated socket close linger time
+2019-02-25 06:07:06,210  WARN  [org.eclipse.jetty.server.AbstractConnector] Ignoring deprecated socket close linger time
+2019-02-25 06:07:06,225  INFO  [org.eclipse.jetty.server.Server] jetty-9.4.12.v20180830patch2; built: 2018-10-24T18:58:11.213Z; git: 27208684755d94a92186989f695db2d7b21ebc51; jvm 1.8.0_191-8u191-b12-2ubuntu0.16.04.1-b12
+2019-02-25 06:07:06,530  INFO  [org.sourceid.websso.servlet.InitServlet] Initializing...
+2019-02-25 06:07:06,610  INFO  [com.pingidentity.crypto.jwk.JwkFacilitator] Using JwkFacilitator() com.pingidentity.crypto.jwk.JwkFacilitator@151db587 with com.pingidentity.crypto.jwk.DirectJsonWebKeysAdder@238acd0b
+2019-02-25 06:07:06,902  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.RsaJsonWebKey{kty=RSA, kid=8pE6Siu6mgtMl3qdY1TJkZBo4BA, use=sig, n=kbXLjtl4rRwkURy7JkCDyQ-pphyFuuNlleuJQH52pyyAFfncGNIyPRWg23z5oEoiRtT_3dFfRhAFZLK4tEIOwnVOwtzqtU1GfwM6lMi3sS3nyS88JmEjUB5VIzsNnQJQ8beylHMjRsKnnX9-_jAp58_GcVkuSIE_x3INu1oK1F3tC7H_34Tp_3ICbygSI2CrxTKQyUnVbdUMHz-QDCbplugXL3kE5V8OduiF_Z0zG3T50VpLpyf_DvD_oXom6gF4eK9ShyblT0oapzaE3EeIPZgAFOvZyynMPlKk909xJJkuBqQUzCYmzGB5ad1wRTf3-KkMMrBe4uIDaHhqQJrL0Q, e=AQAB}
+2019-02-25 06:07:06,903  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=lSwya1XKHsIrjccDXnessQ8JEOc, use=sig, x=7klJ20etK7vc13-WOSEMUJXEZVt498MYhvhhCOqDZZA, y=S306uyHQRWAV4Qjs9WWX97BhGfVzAHtyb9ko3BJPehE, crv=P-256}
+2019-02-25 06:07:06,903  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=tCI-amZj99-mZhOeH2oDHdI9sw0, use=sig, x=IRyhRQy_PmqqT0GloFPcP23KWuwyKlADvwDpKMMvrG43U_K-dK3EtVUYMOyZ6GVR, y=e5BqBUbKqRFPgNkHlL0bttRceYNIGrzKLQT2WneeHiK1wxsEylrXhUiMk4aoFG9h, crv=P-384}
+2019-02-25 06:07:06,903  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=VLvew5iWFXpTTYQqibm_c0kPKSU, use=sig, x=AIGjuBu0G_Q0nJdGFt6SvBYVS1FoUBnN2GXuOws-wuQPZ3Sa3nTsmzyRU732FZdANzTbeaeiFhS42nWVSGnZHv_X, y=AatBPcSelKto-eAKdwD_uMAGUEnRGD07pqTUdzPEzePS-uzUUGrOWAAhYJv7Qz3KHVXHUSdM1YSHUMEVxmVXkP3k, crv=P-521}
+2019-02-25 06:07:06,904  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.RsaJsonWebKey{kty=RSA, kid=uVFgSixly0kZRUlnhT0dVBpU818, use=enc, n=p5EfqkEvlL_VponVJBlnPJAvglZtY8GCMSiceBGNs6_-qdOQRDTOTmRJackKK2eKlDk2K9hoZwFaCcqE5jr_dlq8DVJyaYlMPBKLvoJrHMPGuhbgsVw0N-dL9Sz5B1iBFO6HKwC86VTal4hxpg390_iHgIjrsfeo9QXDQ4gvhasbWPhliqIHUdRkQL6p2lmQw5iNXz1Q4ByT8rdEB9ArTsqFXQlzL-98TnobV49VrxtzG0xQBF0Y93iys91VmH6DQuol1W_zDoVPbfa-2N-TmyTGwznuOCxRvXwbv3OjBW7NQuVkz6NWYjjzfGUrAW5Pibr4n-r2Q8JHRixnT9p-dQ, e=AQAB}
+2019-02-25 06:07:06,904  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=rJGETCA5JJ3uJCdJCm-tAiUxEzE, use=enc, x=oRCy9bnmVu5_q2oZccSRYAoGl1wPU4RYfPECnIoQppA, y=CFaz6y1aMEUUVZW45Kv1M-tqw5TbT5qKQEFnfuX77uc, crv=P-256}
+2019-02-25 06:07:06,904  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=40E32j_4ha3tD5oqRc9pkuSyTX4, use=enc, x=lkOD11ZYYP7arRhmCBx42MYVqCtf9rdlxnIdtuEs9Z3NuVmQhroynrjjjuIl_STK, y=NbBS3deIbMyVHm-v7COT3lpy6C3PqPjQLHLUPF696Ndkf8D35IMXALQxzA1HkAGC, crv=P-384}
+2019-02-25 06:07:06,904  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=OLWVrJUeqGHuIZ_agyiFAa8QJK0, use=enc, x=AIbcmOSMd3F2mkkKKTGFaCZats1QjWuiwcoC9Llbxz5DphR6IUcEOgxyAwJcEEZ4tLYujc4tzYuVmbxw9uP9VVdB, y=APseCKqWX5JTSbeAUdD8VyT2CLi-PnFWG8ZbOZvIrPmO4bMVYU8nOIVpHDlNORK8MLX7FGcEsXzIT32RaihnViQ1, crv=P-521}
+2019-02-25 06:07:07,126  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.RsaJsonWebKey{kty=RSA, kid=46vQ9JJ5YtF5ZIUBV7AkO4aJBwg, use=sig, n=glkKlqOz8p9Z8LOZGFTSSLZl6k4zJjrAg7pUfx2ZdBc9VFZogssKRyRno_QRe_L7yS9sTEiQJvv1YSki0mLOe7e4Da8Gk0kmAa4zQ6mG2AiF1QN38jCh4vL7BEKFuzXfy9s0xoH3e38JFVOlA3xSRmBKxoB9GSesIt0H__DzZVDkwsLt3dcm3xsRboQppXrU1G4q6tx5ebNzebss8SE-5sY9s5gVsCraEZ-9HHH99ZmGt5pLQkOzFrH12H-JT4bDei_yu8lh5C_3VR2-kGBKf5VktQPqQ1C2vDXa1vbcEEGZdqNlbtQDo8R3Q8QFVJ0lijobWnCtEX__lB1KUrDKfw, e=AQAB}
+2019-02-25 06:07:07,126  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=R1rEfhcURsrpVJ_hT_HZkkeEnuo, use=sig, x=nmAMG0WqmBvhO-9DAKX2pT1bqLfvQYDRX2cU_lu9CZs, y=VKCSb8d3I09miqMzbtCdluV1uZ2GDLQMPUMd4wMa9tw, crv=P-256}
+2019-02-25 06:07:07,126  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=OoRgih-iNwCkFtQB4AHdlQpii9k, use=sig, x=xczCaAxcEhwbIaJjqKaAc8HDvjLnmkpEQ0kYNOvPS8XawyqTx81Er9_WIVsTyah8, y=HozxIWYhmBTPbFY1auGc3HWXKpU0GvDv5vttn3TT_XIT0DioMg2-9ZjzwRCuvoNq, crv=P-384}
+2019-02-25 06:07:07,127  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=GdvAGJaaSxZvpjTZztxrEaG1F88, use=sig, x=AGbDv0sPQl7CU1mW3jLZRKryC27rwJwdl9APQokBujmhDq-XJ54rnpMoNekUmubmEPSQvlnn0ChQ8u15NUt-P6-7, y=AZHT2RztfSVWGStbnbniw7j-_C26GW0PQfE89Km78aOBF5PjFuCk9V7GeRWq5a0LNaejGuwGk8aC-EOP9JcjjGRB, crv=P-521}
+2019-02-25 06:07:07,127  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.RsaJsonWebKey{kty=RSA, kid=6wenDejgzkfqRtTzWWZPMsii5mI, use=enc, n=kW2BeAXX_O0yS7M4eFemk3RjFEDlm-jmtfbdAdIohhaM91VWgn0OPWKVTxwB6hGv7Iau9FFvxut01FNC2SU8Fvoc7LqVT8SrOwW_-4xT4IgLudTfqICbkjAwYDwdwyTtUyaS3fbKzaflQ7k4-JQFVXMCxulaQGLqiQU2iXZewcq-xc-yvVCeLvP5eRjEqj9j4exJHpK3GKW9-3vaIQh9Nex7Chr28_a71wT8AhKylV_B0kJq-huZ0ECRzIOkVGifULBZJSISlpKsx8USxTa_WEZDf7K2aNSaiRgZj6iTXyE1oEB5mMXyiYucmzgXDuNACOKd8UZaWYqSab-5Be0dRw, e=AQAB}
+2019-02-25 06:07:07,127  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=RhXjhG4gaVCIivVxpfyL9XMPnuA, use=enc, x=lF4VC9Duqon5KRtK4gCuoBYVr2HQC04q2fH5ZZO9UJo, y=t61U6k5w0KE0GjaM989t_MAqIPBQ0vJ5bcD5p4wH28M, crv=P-256}
+2019-02-25 06:07:07,127  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=lgZ1eGHplvC1Jv_7Ea6dlLMwwa0, use=enc, x=ZJBrddUhBezAlwSP3lVE77KC5XOJzSacsCIyfy-uMel3PXu0Cubm_ugmePFUev0Q, y=JfNFgzorMwoe1HscLZbi1nl5goPXvTSvhmbRYWn-J7wzUApZ-AKWq3kpdCCKneLX, crv=P-384}
+2019-02-25 06:07:07,127  INFO  [com.pingidentity.crypto.jwk.JwkState] Added new key to JSON Web Key Set: org.jose4j.jwk.EllipticCurveJsonWebKey{kty=EC, kid=Cxn8Ovq-o-fl3q3CMIlGwv9_Zfc, use=enc, x=AWbAILJszNDFvZDqug75pzJ3gyUidMgzAYs2SPOHW-IDlVgV1gprA0s8HBP72bcVzrikj_2K8c3Tey3xJu_3vmQ3, y=ARPC4oAZ_DlW8ZKBzi4j0MKYAlLm4WHc9StGIX2WNm_s2JQrcj-OcxESBawDuIBBBofZqNM2zR6Cdr5i4_ZwfX79, crv=P-521}
+2019-02-25 06:07:07,131  INFO  [org.sourceid.websso.servlet.InitServlet] Starting org.sourceid.saml20.domain.mgmt.impl.MediatorImpl$3@38eb2c50 at interval of 5000ms as indicated by ConfigArchiveDeployTimerInterval in timer-intervals.xml
+2019-02-25 06:07:07,134  INFO  [org.sourceid.websso.servlet.InitServlet] Starting com.pingidentity.crypto.ExpirationNotifier@10ee04df at interval of 43200000ms as indicated by CertExpirationNotifierTimerInterval in timer-intervals.xml
+2019-02-25 06:07:07,152  INFO  [org.sourceid.websso.servlet.InitServlet] Starting org.sourceid.saml20.domain.util.api.filesystem.ConnectionImporter@39e67516 at interval of 5000ms as indicated by ConnectionImportTimerInterval in timer-intervals.xml
+2019-02-25 06:07:07,402  INFO  [com.pingidentity.jmx.JmxBootstrapper] isActive=false and registry port is 1099
+2019-02-25 06:07:07,402  INFO  [com.pingidentity.jmx.JmxBootstrapper] Not starting Jmx Connector Server because rmi.registry.port config field is not set or service not active in application auth.
+2019-02-25 06:07:07,585  INFO  [org.sourceid.websso.servlet.DeferredInitServlet] Initializing...
+2019-02-25 06:07:07,585  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@6ceb7b5e{/,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9031-pf-runtime.war-_-any-5662491194515290195.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pf-runtime.war}
+2019-02-25 06:07:07,589  INFO  [org.eclipse.jetty.server.AbstractNCSARequestLog] Opened /home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/log/2019_02_25.request.log
+2019-02-25 06:07:07,592  INFO  [org.eclipse.jetty.deploy.providers.ScanningAppProvider] Deployment monitor [file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/] at interval 1
+2019-02-25 06:07:07,801  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:08,037  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=235ms
+2019-02-25 06:07:08,060  INFO  [org.eclipse.jetty.server.handler.ContextHandler._pf_scim] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:08,102  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@1b5c3e5f{PF-SCIM,/pf-scim,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9031-pf-scim.war-_pf-scim-any-8025055324411774092.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pf-scim.war}
+2019-02-25 06:07:08,141  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:08,146  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=4ms
+2019-02-25 06:07:08,172  INFO  [org.eclipse.jetty.server.handler.ContextHandler._provisioner_runtime] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:08,174  INFO  [org.eclipse.jetty.server.handler.ContextHandler._provisioner_runtime] Initializing Spring root WebApplicationContext
+2019-02-25 06:07:08,175  INFO  [org.springframework.web.context.ContextLoader] Root WebApplicationContext: initialization started
+2019-02-25 06:07:08,248  INFO  [org.springframework.web.context.support.XmlWebApplicationContext] Refreshing Root WebApplicationContext: startup date [Mon Feb 25 06:07:08 GMT 2019]; root of context hierarchy
+2019-02-25 06:07:08,305  INFO  [org.springframework.beans.factory.xml.XmlBeanDefinitionReader] Loading XML bean definitions from ServletContext resource [/WEB-INF/applicationContext.xml]
+2019-02-25 06:07:08,519  INFO  [org.springframework.web.context.ContextLoader] Root WebApplicationContext: initialization completed in 344 ms
+2019-02-25 06:07:08,520  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@4047d2d9{Provisioner,/provisioner-runtime,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9031-provisioner-runtime.war-_provisioner-runtime-any-4297038484086155377.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/provisioner-runtime.war}
+2019-02-25 06:07:08,565  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:08,570  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=5ms
+2019-02-25 06:07:08,573  INFO  [org.eclipse.jetty.server.handler.ContextHandler._pingid_web] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:08,575  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@6614bd4b{PingID Offline Authentication,/pingid-web,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9031-pingid-web.war-_pingid-web-any-6375768495956108753.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pingid-web.war}
+2019-02-25 06:07:08,651  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:08,702  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=50ms
+2019-02-25 06:07:08,724  INFO  [org.eclipse.jetty.server.handler.ContextHandler._pf_ws] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:08,737  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@4397a639{PF Runtime Webservices,/pf-ws,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9031-pf-ws.war-_pf-ws-any-1215331850150327467.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pf-ws.war}
+2019-02-25 06:07:08,759  INFO  [com.pingidentity.appserver.jetty.server.connector.ServerConnector] Starting listener class com.pingidentity.appserver.jetty.server.connector.ServerConnector 9031
+2019-02-25 06:07:08,787  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] x509=X509@36c281ed(941vy6tovcmww7azgfkdurtjy,h=[localhost],w=[]) for RuntimeSslContextFactory@15d42ccb[provider=null,keyStore=null,trustStore=null]
+2019-02-25 06:07:08,825  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_AES_128_GCM_SHA256' is supported
+2019-02-25 06:07:08,825  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_AES_256_GCM_SHA384' is supported
+2019-02-25 06:07:08,826  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_CHACHA20_POLY1305_SHA256' is supported
+2019-02-25 06:07:08,848  INFO  [org.eclipse.jetty.server.AbstractConnector] Started ServerConnector@6f012914{SSL,[ssl, http/1.1]}{0.0.0.0:9031}
+2019-02-25 06:07:08,849  INFO  [com.pingidentity.appserver.jetty.server.connector.ServerConnector] Not starting listener class com.pingidentity.appserver.jetty.server.connector.ServerConnector because port was set to -1
+2019-02-25 06:07:08,849  INFO  [com.pingidentity.appserver.jetty.server.connector.ServerConnector] Not starting listener class com.pingidentity.appserver.jetty.server.connector.ServerConnector because port was set to -1
+2019-02-25 06:07:08,849  INFO  [org.eclipse.jetty.server.Server] Started @7999ms
+2019-02-25 06:07:08,850  INFO  [org.eclipse.jetty.server.Server] jetty-9.4.12.v20180830patch2; built: 2018-10-24T18:58:11.213Z; git: 27208684755d94a92186989f695db2d7b21ebc51; jvm 1.8.0_191-8u191-b12-2ubuntu0.16.04.1-b12
+2019-02-25 06:07:08,865  INFO  [org.eclipse.jetty.server.AbstractNCSARequestLog] Opened /home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/log/2019_02_25.request2.log
+2019-02-25 06:07:08,867  INFO  [org.eclipse.jetty.deploy.providers.ScanningAppProvider] Deployment monitor [file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/] at interval 1
+2019-02-25 06:07:09,266  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:10,038  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=771ms
+2019-02-25 06:07:10,086  INFO  [org.eclipse.jetty.server.handler.ContextHandler.pf_admin_api] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:10,305  INFO  [com.pingidentity.pf.admin.rest.servlet.SwaggerConfig] The external facing admin API URL is https://lucid-precision-m4700:9999/pf-admin-api/v1
+2019-02-25 06:07:10,314  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@559cedee{PF ADMIN CONSOLE API,/pf-admin-api,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9999-pf-admin-api.war-_pf-admin-api-any-8542560878714307971.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pf-admin-api.war}
+2019-02-25 06:07:10,350  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:10,354  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=3ms
+2019-02-25 06:07:10,356  INFO  [org.eclipse.jetty.server.handler.ContextHandler.pf_mgmt_ws] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:10,360  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@74606204{PF,/pf-mgmt-ws,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9999-pf-mgmt-ws.war-_pf-mgmt-ws-any-7093344572888734381.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pf-mgmt-ws.war}
+2019-02-25 06:07:10,450  WARN  [org.eclipse.jetty.annotations.AnnotationParser] Unknown asm implementation version, assuming version 393216
+2019-02-25 06:07:10,453  INFO  [org.eclipse.jetty.annotations.AnnotationConfiguration] Scanning elapsed time=2ms
+2019-02-25 06:07:10,458  INFO  [org.eclipse.jetty.server.handler.ContextHandler.pingfederate] No Spring WebApplicationInitializer types detected on classpath
+2019-02-25 06:07:10,601  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Started o.e.j.w.WebAppContext@d919544{HuronPeak,/pingfederate,file:///home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/work/jetty-0.0.0.0-9999-pingfederate.war-_pingfederate-any-6574092354448443467.dir/webapp/,AVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pingfederate.war}
+2019-02-25 06:07:10,618  INFO  [com.pingidentity.appserver.jetty.server.connector.ServerConnector] Starting listener class com.pingidentity.appserver.jetty.server.connector.ServerConnector 9999
+2019-02-25 06:07:10,626  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] x509=X509@474179fa(941vy6tovcmww7azgfkdurtjy,h=[localhost],w=[]) for AdminSslContextFactory@467b0f6e[provider=null,keyStore=null,trustStore=null]
+2019-02-25 06:07:10,629  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_AES_128_GCM_SHA256' is supported
+2019-02-25 06:07:10,629  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_AES_256_GCM_SHA384' is supported
+2019-02-25 06:07:10,629  INFO  [org.eclipse.jetty.util.ssl.SslContextFactory] No Cipher matching 'TLS_CHACHA20_POLY1305_SHA256' is supported
+2019-02-25 06:07:10,634  INFO  [org.eclipse.jetty.server.AbstractConnector] Started ServerConnector@51751e5f{SSL,[ssl, http/1.1]}{0.0.0.0:9999}
+2019-02-25 06:07:10,635  INFO  [org.eclipse.jetty.server.Server] Started @9784ms
+2019-02-25 06:12:15,532  INFO  [com.pingidentity.fsm.SessionTimeout] Application '/pingfederate' session timeout is 30 minutes.
+2019-02-25 06:12:15,564  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license found for this server (/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/conf/pingfederate.lic)
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:12:15,564  INFO  [org.sourceid.util.license.Watcher] Server licensing status is now: OK
+2019-02-25 06:12:15,567  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:12:15,579  INFO  [org.sourceid.saml20.domain.mgmt.AbstractAuthManager] pf.console.authentication Authentication: native
+2019-02-25 06:12:24,048  INFO  [org.sourceid.saml20.domain.mgmt.AbstractAuthManager] pf.admin.api.authentication Authentication: native
+2019-02-25 06:12:51,018  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:12:51,029  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:17,926  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:17,987  INFO  [com.pingidentity.fsm.SessionTimeout] Application '/pingfederate' session timeout is 30 minutes.
+2019-02-25 06:46:17,987  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:28,510  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:28,514  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:33,218  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:33,227  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:33,243  INFO  [org.sourceid.util.license.PingLicense] License loaded:
+License Edition: Free
+License ID: 1123892
+Issue Date: 24/02/19
+Product: PingFederate
+Version: 9.2
+Issued To: unspecified
+Org: unspecified
+Node Limit: unlimited
+Connection Limit: unlimited
+Expiration Date: 24/03/19
+Outbound Provisioning: true
+WS-Trust STS: true
+OAuth: true
+Generator: WebAPI
+2019-02-25 06:46:33,244  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:33,248  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:36,765  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:36,772  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:36,772  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license file was found.
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:46:51,102  INFO  [org.sourceid.util.license.PingLicense] License loaded:
+License Edition: Free
+License ID: 1123892
+Issue Date: 24/02/19
+Product: PingFederate
+Version: 9.2
+Issued To: unspecified
+Org: unspecified
+Node Limit: unlimited
+Connection Limit: unlimited
+Expiration Date: 24/03/19
+Outbound Provisioning: true
+WS-Trust STS: true
+OAuth: true
+Generator: WebAPI
+2019-02-25 06:46:51,102  INFO  [org.sourceid.util.license.Watcher] Server licensing status is now: WARN
+2019-02-25 06:46:51,105  WARN  [org.sourceid.util.license.NotificationSupport$1] You are approaching the limit for your PingFederate license.
+License Edition: Free
+License ID: 1123892
+Issue Date: 24/02/19
+Product: PingFederate
+Version: 9.2
+Issued To: unspecified
+Org: unspecified
+Node Limit: unlimited
+Connection Limit: unlimited
+Expiration Date: 24/03/19
+Outbound Provisioning: true
+WS-Trust STS: true
+OAuth: true
+Generator: WebAPI
+2019-02-25 06:58:17,372  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@1b5c3e5f{PF-SCIM,/pf-scim,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pf-scim.war}
+2019-02-25 06:58:17,373  INFO  [org.eclipse.jetty.server.handler.ContextHandler._provisioner_runtime] Closing Spring root WebApplicationContext
+2019-02-25 06:58:17,373  INFO  [org.springframework.web.context.support.XmlWebApplicationContext] Closing Root WebApplicationContext: startup date [Mon Feb 25 06:07:08 GMT 2019]; root of context hierarchy
+2019-02-25 06:58:17,375  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@4047d2d9{Provisioner,/provisioner-runtime,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/provisioner-runtime.war}
+2019-02-25 06:58:17,377  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@6614bd4b{PingID Offline Authentication,/pingid-web,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pingid-web.war}
+2019-02-25 06:58:17,379  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@4397a639{PF Runtime Webservices,/pf-ws,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy/pf-ws.war}
+2019-02-25 06:58:17,404  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@559cedee{PF ADMIN CONSOLE API,/pf-admin-api,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pf-admin-api.war}
+2019-02-25 06:58:17,407  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@74606204{PF,/pf-mgmt-ws,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pf-mgmt-ws.war}
+2019-02-25 06:58:17,411  INFO  [org.eclipse.jetty.server.handler.ContextHandler] Stopped o.e.j.w.WebAppContext@d919544{HuronPeak,/pingfederate,null,UNAVAILABLE}{/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/deploy2/pingfederate.war}
+2019-02-25 06:59:34,465  WARN  [org.sourceid.util.license.PingLicense] 
+**********************************************************
+No license found for this server (/home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/conf/pingfederate.lic)
+You do not have a valid license configured. To obtain a valid license, please contact your vendor's Customer Support.
+**********************************************************
+2019-02-25 06:59:34,465  INFO  [org.sourceid.util.license.Watcher] Server licensing status is now: OK
+2019-02-25 06:59:34,465  ERROR [org.sourceid.util.license.Watcher] Unexpected problem in timed task.
+org.sourceid.config.ConfigurationException: Input file does not exist: /home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/data/sourceid-saml2-local-metadata.xml
+	at com.pingidentity.configservice.impl.FileStreamLoader.getInputStream(FileStreamLoader.java:49) ~[pf-protocolengine.jar:?]
+	at com.pingidentity.configservice.impl.FileStreamLoader.getInputStream(FileStreamLoader.java:38) ~[pf-protocolengine.jar:?]
+	at $StreamLoader_16923438a2f.getInputStream($StreamLoader_16923438a2f.java) ~[?:?]
+	at com.pingidentity.configservice.impl.StreamXmlLoader.loadRawXml(StreamXmlLoader.java:56) ~[pf-protocolengine.jar:?]
+	at com.pingidentity.configservice.impl.AbstractXmlLoader.load(AbstractXmlLoader.java:48) ~[pf-protocolengine.jar:?]
+	at $XmlLoader_16923438a2d.load($XmlLoader_16923438a2d.java) ~[?:?]
+	at org.sourceid.saml20.metadata.local.impl.MetadataLocalXmlLoaderImpl.reload(MetadataLocalXmlLoaderImpl.java:126) ~[pf-protocolengine.jar:?]
+	at $MetadataLocal_16923438a43.reload($MetadataLocal_16923438a43.java) ~[?:?]
+	at org.sourceid.util.license.LicenseManager.getLicense(LicenseManager.java:117) ~[pf-protocolengine.jar:?]
+	at org.sourceid.util.license.Watcher.doTask(Watcher.java:21) ~[pf-protocolengine.jar:?]
+	at com.pingidentity.common.util.TimerTaskBase.run(TimerTaskBase.java:18) ~[pf-protocolengine.jar:?]
+	at java.util.TimerThread.mainLoop(Timer.java:555) ~[?:1.8.0_191]
+	at java.util.TimerThread.run(Timer.java:505) ~[?:1.8.0_191]
+Caused by: java.io.FileNotFoundException: /home/lucid/projects/ambientai/ping/pingfederate-9.2.1/pingfederate/server/default/data/sourceid-saml2-local-metadata.xml (No such file or directory)
+	at java.io.FileInputStream.open0(Native Method) ~[?:1.8.0_191]
+	at java.io.FileInputStream.open(FileInputStream.java:195) ~[?:1.8.0_191]
+	at java.io.FileInputStream.<init>(FileInputStream.java:138) ~[?:1.8.0_191]
+	at com.pingidentity.configservice.impl.FileStreamLoader.getInputStream(FileStreamLoader.java:45) ~[pf-protocolengine.jar:?]
+	... 12 more
+2019-02-25 09:34:40,441  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] Shutting down the SoapHttpConnectionPoolingManager
+2019-02-25 09:34:40,441  INFO  [org.sourceid.common.soap.soap11.SoapHttpConnectionPoolingManager] SoapHttpConnectionPoolingManager shut down
+2019-02-25 09:34:40,442  INFO  [org.sourceid.saml20.domain.mgmt.impl.MediatorImpl$ShutdownHook] PingFederate shutdown...

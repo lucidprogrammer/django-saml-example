@@ -1,0 +1,13 @@
+ID=1123892
+Product=PingFederate
+Version=9.2
+IssueDate=2019-02-24
+Tier=Free
+ExpirationDate=2019-03-24
+EnforcementType=0
+SaasProvisioning=true
+WSTrustSTS=true
+OAuth=true
+Generator=WebAPI
+SignCode=FF07
+Signature=302D02147A6AB88B9B9E5D407210360519A10D8C4028E47F02150082549E24F32CAB16EEC13C0F8CC36196AB540121

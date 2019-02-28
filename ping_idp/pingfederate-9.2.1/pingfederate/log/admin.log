@@ -1,0 +1,3 @@
+2019-02-25 06:47:27,029 | Administrator | UserAdmin,Admin,CryptoAdmin | 127.0.0.1 | USER | LOGIN_ATTEMPT |  | Login was successful
+2019-02-25 06:47:27,069 | Administrator | UserAdmin,Admin,CryptoAdmin | 127.0.0.1 | USER | ACTIVATE |  | Administrator
+2019-02-25 06:51:05,105 | Administrator | UserAdmin,Admin,CryptoAdmin | 127.0.0.1 | METADATA | EXPORT |  | metadata.xml

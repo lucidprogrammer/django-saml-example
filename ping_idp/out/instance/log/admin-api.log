@@ -1,0 +1,10 @@
+2019-02-27 10:11:07,940| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 
+2019-02-27 10:11:12,300| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 
+2019-02-27 10:11:21,387| unknown| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 401 
+2019-02-27 10:11:21,422| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 
+2019-02-27 10:12:06,493| unknown| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 401 
+2019-02-27 10:12:06,526| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 
+2019-02-27 10:29:22,188| unknown| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 401 
+2019-02-27 10:29:22,222| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 
+2019-02-27 10:33:10,399| unknown| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 401 
+2019-02-27 10:33:10,436| Administrator| Bearer| 172.18.0.1| GET| /authenticationPolicyContracts?page=1&numberPerPage=50&filter=| 200 

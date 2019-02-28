@@ -1,0 +1,15 @@
+2019-02-28 04:59:06,268| tid:YqJUo0ZrNgHHxw_BRny3FhKj-jI| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 8d9341e256e0| IdP| inprogress| sample| | 1239 
+2019-02-28 04:59:27,987| tid:YqJUo0ZrNgHHxw_BRny3FhKj-jI| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 8d9341e256e0| IdP| success| sample| | 63 
+2019-02-28 04:59:28,037| tid:YqJUo0ZrNgHHxw_BRny3FhKj-jI| SSO| lucidprogrammer@hotmail.com| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 8d9341e256e0| IdP| success| sample| | 113 
+2019-02-28 05:07:48,635| tid:vLYK76g05NbrpIA1DOdegIRIoyY| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 540f35ffd226| IdP| inprogress| sample| | 1170 
+2019-02-28 05:08:16,548| tid:vLYK76g05NbrpIA1DOdegIRIoyY| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 540f35ffd226| IdP| success| sample| | 66 
+2019-02-28 05:08:16,603| tid:vLYK76g05NbrpIA1DOdegIRIoyY| SSO| lucidprogrammer@hotmail.com| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 540f35ffd226| IdP| success| sample| | 121 
+2019-02-28 05:30:00,419| tid:aCEsmhUz3CYC-zk7zX9QYE3kN-Y| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| inprogress| sample| | 1231 
+2019-02-28 05:30:17,057| tid:aCEsmhUz3CYC-zk7zX9QYE3kN-Y| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 73 
+2019-02-28 05:30:17,113| tid:aCEsmhUz3CYC-zk7zX9QYE3kN-Y| SSO| lucidprogrammer@hotmail.com| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 129 
+2019-02-28 06:29:43,621| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| inprogress| sample| | 12 
+2019-02-28 06:30:12,015| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 17 
+2019-02-28 06:30:12,021| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| SSO| lucidprogrammer@hotmail.com| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 23 
+2019-02-28 06:31:08,668| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| inprogress| sample| | 13 
+2019-02-28 06:31:15,265| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 17 
+2019-02-28 06:31:15,270| tid:o8JE6hr5jbiOhIFb8yJmP8JiUww| SSO| lucidprogrammer@hotmail.com| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 3511b869ff79| IdP| success| sample| | 22 

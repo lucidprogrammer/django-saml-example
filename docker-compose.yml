@@ -1,0 +1,67 @@
+version: '3.5'
+
+services:
+  # ping_directory:
+  #   image: pingidentity/pingdirectory:latest
+  #   container_name: ping_directory
+  #   ports:
+  #     - "1389:389"
+  #     - "636:636"
+  #     - "8443:443"
+  #     - "689:689"
+  #     - "8989:8989"
+  #     - "5005:5005"
+  #   environment:
+  #     - "SERVER_PROFILE_URL=https://github.com/pingidentity/server-profile-pingdirectory-basic.git"
+    # volumes:
+    #   # - "${PWD}/ping_idp/ping_directory/secrets:/usr/local/secrets"
+    #   - "${PWD}/ping_idp/ping_directory/in:/opt/in"
+    #   - "${PWD}/ping_idp/ping_directory/out:/opt/out"
+
+  ping_idp:
+    image: pingidentity/pingfederate:latest
+    restart: always
+    container_name: ping_idp
+    ports:
+      - "9031:9031"  # runtime engine
+      - "9032:9032"  # runtime engine
+      - "9999:9999"  # admin console
+    volumes:
+      - "${PWD}/ping_idp/in:/opt/in"
+      - "${PWD}/ping_idp/out:/opt/out"
+
+  simplesaml_idp:
+    build: ./simplesaml_idp
+    container_name: simplesaml_idp
+    restart: always
+    ports:
+      - "9777:80"
+    environment:
+      - "PORT=80"
+      - "adminpassword=password"
+      - "technicalcontact_name=Lucid Programmer"
+      - "technicalcontact_email=lucidprogrammer@hotmail.com"
+    volumes:
+      - "${PWD}/simplesaml_idp/saml20-sp-remote.php:/app/saml/metadata/saml20-sp-remote.php:ro"
+  djangosp_simplesamlidp:
+    build: ./djangosp_simplesamlidp
+    container_name: djangosp_simplesamlidp
+    restart: always
+    working_dir: /sp/hello
+    command: python /sp/hello/manage.py runserver 0.0.0.0:8000
+    volumes:
+      - "${PWD}/djangosp_simplesamlidp:/sp"
+      - "${PWD}/sp_base/django-saml2-auth/django_saml2_auth/views.py:/usr/local/lib/python3.7/site-packages/django_saml2_auth/views.py"
+    ports:
+      - "8000:8000"
+  djangosp_pingfederateidp:
+    build: ./djangosp_pingfederateidp
+    container_name: djangosp_pingfederateidp
+    restart: always
+    working_dir: /sp/hello
+    command: python /sp/hello/manage.py runserver 0.0.0.0:8000
+    volumes:
+      - "${PWD}/djangosp_pingfederateidp:/sp"
+      - "${PWD}/sp_base/django-saml2-auth/django_saml2_auth/views.py:/usr/local/lib/python3.7/site-packages/django_saml2_auth/views.py"
+    ports:
+      - "8001:8000"

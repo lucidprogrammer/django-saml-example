@@ -1,0 +1,5 @@
+2019-02-26 13:32:10,713| tid:tz47Mb68sZQjaPZFIZ6MUmycaD8| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 1af8ef21e5db| IdP| success| sample| | 34 
+2019-02-26 13:32:10,747| tid:tz47Mb68sZQjaPZFIZ6MUmycaD8| SSO| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 1af8ef21e5db| IdP| success| sample| | 68 
+2019-02-26 13:46:03,187| tid:QvmVwtvuy1J_zGrARpC9lw3To-c| AUTHN_ATTEMPT| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 1af8ef21e5db| IdP| inprogress| sample| | 11 
+2019-02-26 13:46:28,545| tid:QvmVwtvuy1J_zGrARpC9lw3To-c| AUTHN_ATTEMPT| lucid| 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 1af8ef21e5db| IdP| success| sample| | 19 
+2019-02-26 13:46:28,548| tid:QvmVwtvuy1J_zGrARpC9lw3To-c| SSO| | 172.18.0.1 | | http://localhost:8001/saml2_auth/acs/| SAML20| 1af8ef21e5db| IdP| success| sample| | 22 

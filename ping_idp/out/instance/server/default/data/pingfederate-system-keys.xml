@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sk:systemKeys xmlns:sk="http://pingidentity.com/2018/01/system-keys">
+    <sk:currentKey>
+        <sk:key>eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiQU5SUGRkaWo1NSIsInZlcnNpb24iOiI5LjIuMS4xIiwiemlwIjoiREVGIn0..z6mOjqfMLvcxN3-HRmSssw.UgmpO6-XgN2eNAy5zr945WeWYNvpIg5Pz5b5aZ4AriZk1vx1sw_ixe_u9ABlVSYm.iwtCJTVSIZOhV1uljgM-RQ</sk:key>
+        <sk:generatedTime>2019-02-25T12:39:42.566Z</sk:generatedTime>
+    </sk:currentKey>
+    <sk:previousKey xsi:nil="true" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"/>
+    <sk:pendingKey>
+        <sk:key>eyJhbGciOiJkaXIiLCJlbmMiOiJBMTI4Q0JDLUhTMjU2Iiwia2lkIjoiQU5SUGRkaWo1NSIsInZlcnNpb24iOiI5LjIuMS4xIiwiemlwIjoiREVGIn0..83WGLPNNeBcD6OLZOoyP9g.0IKhP8ul2skNqB8q8Q68kQ9HezS0SnPR0KNfvX1GhArOWmCLoXcott95cUveF-_2.UMA6q2eG3Seg6SAwKGlcrg</sk:key>
+        <sk:generatedTime>2019-02-25T12:39:42.567Z</sk:generatedTime>
+    </sk:pendingKey>
+</sk:systemKeys>

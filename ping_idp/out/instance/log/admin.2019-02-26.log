@@ -1,0 +1,8 @@
+2019-02-26 13:12:24,877 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | USER | LOGIN_ATTEMPT |  | Login was successful
+2019-02-26 13:22:48,711 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | SP_CONNECTION_DRAFT | MODIFY |  | http://localhost:8001/saml2_auth/acs/
+2019-02-26 13:23:41,731 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | SP_CONNECTION_DRAFT | MODIFY |  | http://localhost:8001/saml2_auth/acs/
+2019-02-26 13:24:02,193 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | SP_CONNECTION_DRAFT | MODIFY |  | http://localhost:8001/saml2_auth/acs/
+2019-02-26 13:25:06,108 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | SP_CONNECTION_DRAFT | MODIFY |  | http://localhost:8001/saml2_auth/acs/
+2019-02-26 13:27:47,983 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | CERTIFICATE | CREATE |  | Dsign Certificate - CN=jc, O=lucid, C=UK
+2019-02-26 13:28:08,439 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | SP_CONNECTION | MODIFY |  | http://localhost:8001/saml2_auth/acs/
+2019-02-26 13:28:56,708 | Administrator | UserAdmin,Admin,CryptoAdmin | 172.18.0.1 | METADATA | EXPORT |  | metadata.xml
