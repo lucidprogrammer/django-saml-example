@@ -2,6 +2,19 @@
 
 Objective of this project is to create a sample Django application as a Service Provider which uses a SAML Identity Provider.
 
+## Project setup
+
+Review the [docker-compose file](docker-compose.yml) to get an idea of the project setup and the specific ports exposed to try out.
+
+There are two django applications, one in http://localhost:8000/admin and the other one in http://localhost:8001/admin. Both of these uses two different Identity Providers. Former uses a php based identity provider(SAML 2.0).You can review how the user details are configured in this [file](simplesaml_idp/authsources.php)
+Latter uses Ping Federate Identity Server. You can review its configuration using this [file](ping_idp/README.md). Ping Federate needs a license file and initial configuration. This repository is configured with a personal dev license. It should ideally work out of the box when you clone it. I haven't tested if it will work on a different location IP address, if ping has any such restrictions. If it does not work, you need to use the same url as seen in the ping_idp README and configure.
+
+There are no user pages configured in django.So the redirect URL for IDP is given as /admin so it will redirect there. In the real application, you may want to do it to redirect to the application's front page url.
+
+### Configuring Django
+
+Review the [Dockerfile](djangosp_pingfederateidp/Dockerfile) and [requirements](djangosp_pingfederateidp/requirements.txt) files first. You may review the code base for [django_saml2_auth](sp_base/) to see how that works. If you need to change, you can change it based on need there itself and map it.
+
 
 # Usage.
 ```
@@ -73,3 +86,8 @@ You will find the saml response as follows which does the login into admin accou
     </saml:Assertion>
 </samlp:Response>
 ```
+
+# Orchestrating Auth
+python3-saml has a more detailed binding, little more complex than the one configured. If you would like to play around with that, use the [docker](django_base/) to try it out.
+
+Later if you wish to make auth itself as a microservice, based on your business need, you may create a custom Auth Backend in Django and let authenticate function redirect to any standard SAML provider, simplesamlphp (free) or pingfederate itself (you may want to configure it as SP). Then use a common session storage. In that manner, you can avoid any auth specific code in your django application.
