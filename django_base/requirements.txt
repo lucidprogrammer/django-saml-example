@@ -1,4 +1,4 @@
-Django==2.1.7
+Django==4.2.22
 gunicorn==19.9.0
 django_saml2_auth==2.2.1
 python3-saml==1.5.0
